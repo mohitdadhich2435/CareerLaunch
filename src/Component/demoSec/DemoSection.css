@@ -1,0 +1,23 @@
+.demo-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  height: 100%;
+}
+
+.demo-card textarea,
+.demo-card input {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: white;
+}
+
+.demo-card textarea::placeholder {
+  color: #cbd5e1;
+}
+
+.demo-card .form-control:focus {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  box-shadow: none;
+}

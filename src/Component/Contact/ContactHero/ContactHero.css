@@ -1,0 +1,18 @@
+.contact-hero {
+  padding: 120px 0;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+.contact-title {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 700;
+  margin: 20px 0;
+}
+
+.contact-subtitle {
+  max-width: 750px;
+  margin: auto;
+  line-height: 1.8;
+  opacity: .9;
+}

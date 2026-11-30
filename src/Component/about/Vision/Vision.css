@@ -1,0 +1,34 @@
+.vision-section {
+  padding: 120px 0;
+
+  background: linear-gradient(135deg,
+      #0f172a,
+      #1e293b);
+
+  color: white;
+}
+
+.vision-content {
+  max-width: 900px;
+  margin: auto;
+}
+
+.vision-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+
+  font-weight: 700;
+
+  margin: 20px 0;
+}
+
+.vision-description {
+  font-size: 1.15rem;
+
+  line-height: 1.9;
+
+  opacity: .9;
+
+  max-width: 750px;
+
+  margin: auto;
+}

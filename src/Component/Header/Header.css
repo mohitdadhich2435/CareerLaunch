@@ -1,0 +1,77 @@
+.navbar {
+  /*background: #4259f7;          /* Deep Navy */
+  background: url("/background.png");
+  padding: 14px 0;
+  border-radius: 14px;
+  margin: 5px auto;
+  width: 98%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Logo / Brand */
+.navbar-brand {
+  color: #f9f8f8 !important;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+
+/* Nav Links */
+.nav-link {
+  color: #cbd5e1 !important;
+  font-weight: 500;
+  /* margin-right: 18px; */
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffffff !important;
+}
+
+/* Active Link (optional future use) */
+.nav-link.active {
+  color: #ffffff !important;
+  border-bottom: 2px solid #3b82f6;
+}
+
+/* Register Button */
+.register-btn {
+  background: #3b82f6;
+  color: #ffffff !important;
+  padding: 6px 18px;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.register-btn:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  border-radius: 10px;
+  border: none;
+  padding: 8px 0;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.dropdown-item {
+  font-weight: 500;
+  padding: 8px 18px;
+  transition: background 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #167ee6;
+}
+
+.navbar-toggler {
+  border: 1px solid #334155;
+  background-color: #0f172a;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}

@@ -1,0 +1,21 @@
+.terms-body {
+  padding: 70px 0 100px;
+  background: #ffffff;
+}
+
+.terms-body-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr 280px;
+  gap: 40px;
+  align-items: start;
+}
+
+@media (max-width: 992px) {
+  .terms-body-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .terms-contents, .terms-contact-card {
+    position: static;
+  }
+}

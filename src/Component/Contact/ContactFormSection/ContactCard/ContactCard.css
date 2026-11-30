@@ -1,0 +1,75 @@
+.contact-card h2 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.contact-card-description {
+  color: #6b7280;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+.contact-item{
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 25px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.contact-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #eef4ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2563eb;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.contact-info h5 {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.contact-info a {
+  display: block;
+  text-decoration: none;
+  margin-bottom: 6px;
+}
+
+.contact-info span{
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.contact-help {
+  display: flex;
+  gap: 20px;
+  padding-top: 35px;
+}
+
+.contact-help h5{
+  margin-bottom: 20px;
+}
+
+.contact-help ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-help li{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: #374151;
+}
+
+.contact-help svg{
+  color: #2563eb;
+}

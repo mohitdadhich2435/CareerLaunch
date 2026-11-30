@@ -1,0 +1,20 @@
+.hero-section {
+  background: url("/image1.png") no-repeat center center;
+  background-size: cover;
+  padding: 140px 0;
+  width: 100%;
+  position: relative;
+}
+.hero{
+  background: linear-gradient(135deg, #0b296a, rgb(9, 44, 245));
+  padding: 10px 0;
+}
+.hero-wrap{
+  background: url("/background.png") no-repeat center center;
+  position: relative;
+  z-index: 999;
+  background-size: cover;
+}
+.btn:hover{
+  transform: translateY(-5px);
+}

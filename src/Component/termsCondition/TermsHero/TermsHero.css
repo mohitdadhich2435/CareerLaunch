@@ -1,0 +1,134 @@
+.terms-hero {
+  padding: 60px 0 100px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1e1b0f 0%, #78350f 50%, #d97706 100%);
+  color: white;
+}
+
+.terms-hero-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.terms-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 22px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, .12);
+  border: 1px solid rgba(255, 255, 255, .2);
+  font-weight: 600;
+  font-size: .85rem;
+  letter-spacing: 1px;
+  margin-bottom: 22px;
+}
+
+.terms-hero-content h1 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.terms-hero-content p {
+  max-width: 520px;
+  color: #fef3c7;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  margin-bottom: 26px;
+}
+
+.terms-updated {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+}
+
+.updated-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, .15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.terms-hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 280px;
+}
+
+.doc-outer {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.doc-icon {
+  width: 150px;
+  height: 170px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.4rem;
+  color: #fde68a;
+}
+
+.floating-badge {
+  position: absolute;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  color: white;
+}
+
+.badge-handshake {
+  top: 10%;
+  left: 5%;
+  background: linear-gradient(135deg, #f59e0b, #b45309);
+}
+
+.badge-check {
+  bottom: 10%;
+  right: 8%;
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.terms-hero::after {
+  content: "";
+  position: absolute;
+  left: -10%;
+  bottom: -90px;
+  width: 120%;
+  height: 180px;
+  background: #ffffff;
+  border-radius: 50%;
+}
+
+@media (max-width: 900px) {
+  .terms-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .terms-hero-visual {
+    margin-top: 30px;
+  }
+}

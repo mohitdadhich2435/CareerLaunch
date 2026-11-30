@@ -1,0 +1,57 @@
+.privacy-contact-card {
+  background: #f8fafc;
+  border-radius: 20px;
+  padding: 32px 26px;
+  text-align: center;
+  position: sticky;
+  top: 100px;
+}
+
+.contact-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+
+.privacy-contact-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.privacy-contact-card p {
+  color: #64748b;
+  line-height: 1.7;
+  font-size: .92rem;
+}
+
+.contact-divider {
+  height: 1px;
+  background: #e2e8f0;
+  margin: 20px 0;
+}
+
+.privacy-contact-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.privacy-contact-card li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #2563eb;
+  font-size: .92rem;
+  font-weight: 500;
+}

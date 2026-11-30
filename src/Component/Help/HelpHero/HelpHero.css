@@ -1,0 +1,123 @@
+.help-hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at top left, #2563eb33 0%, transparent 35%),
+    radial-gradient(circle at bottom right, #4f46e533 0%, transparent 35%),
+    linear-gradient(135deg, #071739 0%, #10255f 50%, #1d4ed8 100%);
+  color: white;
+}
+
+.help-content {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  z-index: 2;
+  position: relative;
+}
+
+.help-badge {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, .08);
+  border: 1px solid rgba(255, 255, 255, .15);
+  backdrop-filter: blur(15px);
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.badge-plus {
+  color: #60a5fa;
+  margin: 0 6px;
+}
+
+.help-content h1 {
+  font-size: clamp(2.8rem, 5vw, 4.2rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 25px;
+}
+
+.help-content h1 span {
+  color: #60a5fa;
+}
+
+.help-content p {
+  max-width: 720px;
+  margin: auto;
+  color: #dbeafe;
+  line-height: 1.9;
+  font-size: 1.15rem;
+}
+
+.floating-icon {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 255, 255, .08);
+  border: 1px solid rgba(255, 255, 255, .08);
+  backdrop-filter: blur(15px);
+  font-size: 2rem;
+  color: white;
+  animation: float 6s ease-in-out infinite;
+}
+
+.icon-1 {
+  top: 22%;
+  left: 10%;
+  background: rgba(37, 99, 235, 0.35);
+}
+
+.icon-2 {
+  top: 22%;
+  right: 10%;
+  background: rgba(168, 85, 247, 0.35);
+}
+
+.icon-3 {
+  bottom: 20%;
+  left: 12%;
+  background: rgba(20, 184, 166, 0.35);
+}
+
+.icon-4 {
+  bottom: 20%;
+  right: 12%;
+  background: rgba(59, 130, 246, 0.35);
+}
+
+@keyframes float {
+
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-18px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.help-hero::after {
+  content: "";
+  position: absolute;
+  left: -10%;
+  bottom: -90px;
+  width: 120%;
+  height: 180px;
+  background: #ffffff;
+  border-radius: 50%;
+}

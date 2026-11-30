@@ -1,0 +1,67 @@
+.privacy-contents {
+  background: #fff;
+  border: 1px solid #eef2ff;
+  border-radius: 20px;
+  padding: 24px;
+  position: sticky;
+  top: 100px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, .05);
+}
+
+.contents-label {
+  display: block;
+  font-size: .8rem;
+  font-weight: 700;
+  color: #2563eb;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.privacy-contents ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.privacy-contents li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #334155;
+  font-weight: 500;
+  transition: .2s;
+}
+
+.privacy-contents li:hover {
+  background: #f8fafc;
+}
+
+.privacy-contents li.active {
+  background: #eff6ff;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.contents-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: #2563eb;
+  font-size: .75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.privacy-contents li.active .contents-num {
+  background: #2563eb;
+  color: white;
+}

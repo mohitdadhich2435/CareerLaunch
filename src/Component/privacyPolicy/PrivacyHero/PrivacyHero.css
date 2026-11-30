@@ -1,0 +1,129 @@
+.privacy-hero {
+  padding: 60px 0 100px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #2563eb 100%);
+  color: white;
+}
+
+.privacy-hero-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.privacy-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 22px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, .12);
+  border: 1px solid rgba(255, 255, 255, .2);
+  font-weight: 600;
+  font-size: .85rem;
+  letter-spacing: 1px;
+  margin-bottom: 22px;
+}
+
+.privacy-hero-content h1 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.privacy-hero-content p {
+  max-width: 480px;
+  color: #dbeafe;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  margin-bottom: 26px;
+}
+
+.privacy-updated {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+}
+
+.updated-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, .15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.privacy-hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 280px;
+}
+
+.shield-outer {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shield-icon {
+  width: 140px;
+  height: 160px;
+  background: rgba(255, 255, 255, .1);
+  clip-path: polygon(50% 0%, 100% 20%, 100% 65%, 50% 100%, 0% 65%, 0% 20%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.4rem;
+  color: #93c5fd;
+}
+
+.floating-badge {
+  position: absolute;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  color: white;
+}
+
+.badge-user {
+  top: 10%;
+  left: 5%;
+  background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+}
+
+.badge-check {
+  bottom: 10%;
+  right: 8%;
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.privacy-hero::after {
+  content: "";
+  position: absolute;
+  left: -10%;
+  bottom: -90px;
+  width: 120%;
+  height: 180px;
+  background: #ffffff;
+  border-radius: 50%;
+}
+
+@media (max-width: 900px) {
+  .privacy-hero-grid { grid-template-columns: 1fr; }
+  .privacy-hero-visual { margin-top: 30px; }
+}

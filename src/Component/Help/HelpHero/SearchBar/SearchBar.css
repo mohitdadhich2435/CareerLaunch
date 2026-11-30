@@ -1,0 +1,76 @@
+.help-search {
+  margin-top: -90px;
+  position: relative;
+  z-index: 20;
+}
+
+.search-card {
+  background: #fff;
+  border-radius: 24px;
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 25px 60px rgba(15, 23, 42, .18);
+  border: 1px solid #eef2ff;
+}
+
+.search-left {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 18px;
+}
+
+.search-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: #eff6ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #2563eb;
+  font-size: 1.3rem;
+}
+
+.search-left input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 1.1rem;
+}
+
+.search-left input::placeholder {
+  color: #94a3b8;
+}
+
+.search-shortcut {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  background: #f8fafc;
+  border-radius: 12px;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.search-card:hover {
+  transform: translateY(-3px);
+  transition: .3s;
+}
+
+@media(max-width:768px) {
+
+  .search-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-shortcut {
+    display: none;
+  }
+
+}

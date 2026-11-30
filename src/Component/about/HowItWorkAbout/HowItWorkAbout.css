@@ -1,0 +1,77 @@
+.how-it-works-section {
+  padding: 100px 0;
+  background: #f8fafc;
+}
+
+.section-header {
+  margin-bottom: 60px;
+}
+
+.section-tag {
+  color: #2563eb;
+  font-size: .9rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.section-subtitle {
+  max-width: 700px;
+  margin: 15px auto;
+  color: #6b7280;
+}
+
+.step-card {
+  position: relative;
+
+  background: #fff;
+  padding: 35px 25px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  height: 100%;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+
+  transition: .3s;
+}
+
+.step-card:hover {
+  transform: translateY(-10px);
+}
+
+.step-number {
+  position: absolute;
+
+  top: 15px;
+  right: 20px;
+
+  font-size: 1rem;
+  font-weight: 700;
+
+  color: #cbd5e1;
+}
+
+.step-icon {
+  font-size: 2.5rem;
+  color: #2563eb;
+
+  margin-bottom: 20px;
+}
+
+.step-card h4 {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.step-card p {
+  color: #6b7280;
+  line-height: 1.7;
+}

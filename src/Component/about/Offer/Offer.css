@@ -1,0 +1,55 @@
+.offer-section {
+  padding: 100px 0;
+  background: #ffffff;
+}
+
+.offer-tag {
+  color: #2563eb;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.offer-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.offer-subtitle {
+  max-width: 700px;
+  margin: 15px auto 0;
+  color: #6b7280;
+}
+
+.offer-card {
+  background: white;
+  border-radius: 20px;
+  padding: 35px 25px;
+  text-align: center;
+  height: 100%;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  transition: all 0.3s ease;
+}
+
+.offer-card:hover {
+  transform: translateY(-10px);
+}
+
+.offer-icon {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #2563eb;
+}
+
+.offer-card h4 {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.offer-card p {
+  color: #6b7280;
+  line-height: 1.7;
+}

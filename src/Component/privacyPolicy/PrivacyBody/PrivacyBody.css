@@ -1,0 +1,21 @@
+.privacy-body {
+  padding: 70px 0 100px;
+  background: #ffffff;
+}
+
+.privacy-body-grid {
+  display: grid;
+  grid-template-columns: 260px 1fr 280px;
+  gap: 40px;
+  align-items: start;
+}
+
+@media (max-width: 992px) {
+  .privacy-body-grid {
+    grid-template-columns: 1fr;
+  }
+  .privacy-contents,
+  .privacy-contact-card {
+    position: static;
+  }
+}
